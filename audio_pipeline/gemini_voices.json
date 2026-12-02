@@ -1,0 +1,14 @@
+{
+  "male_genz": {
+    "id": "voice_hui8nzl7ksab",
+    "display_name": "Naga Loklua GenZ Male Creator",
+    "gender": "male",
+    "language_code": "id-ID"
+  },
+  "female_genz": {
+    "id": "voice_yl74ly8lgwu4",
+    "display_name": "Naga Loklua GenZ Female Creator",
+    "gender": "female",
+    "language_code": "id-ID"
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Rendered video outputs (exceeds GitHub 100 MB limit; use GitHub Releases)
+out/
+
+# Intermediate & backup audio assets
+public/audio/_*/
+public/audio/_music_v2_synth_backup.wav
+
+# Personal voice reference samples
+audio_pipeline/*.wav
+audio_pipeline/*.m4a
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment & secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
